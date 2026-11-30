@@ -1,0 +1,13 @@
+SaleId,UserId,Language,Location,ProductId,ProductDescription,SellingPrice
+1001,1,Telugu,Nalgonda,1,Solar Study Lamp,450.0
+1002,1,Telugu,Nalgonda,2,Portable Solar Dryer,1800.0
+1003,2,Telugu,Warangal,1,Solar Study Lamp,450.0
+1004,2,Telugu,Warangal,3,Family Hygiene Kit,250.0
+1005,3,Hindi,Karimnagar,2,Portable Solar Dryer,1850.0
+1006,3,Hindi,Karimnagar,1,Solar Study Lamp,460.0
+1007,4,Telugu,Guntur,3,Family Hygiene Kit,240.0
+1008,1, telugu ,nalgonda,1,Solar Study Lamp,450.0
+1008,1,Telugu,Nalgonda,1,Solar Study Lamp,450.0
+1009,2,Telugu,,2,Portable Solar Dryer,1800.0
+1010,4,English,Guntur,3,Family Hygiene Kit,-50.0
+1011,3,Spanish,Karimnagar,1,Solar Study Lamp,450.0

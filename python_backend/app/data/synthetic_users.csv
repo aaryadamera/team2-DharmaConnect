@@ -1,0 +1,6 @@
+UserId,UserName,Age,PhoneNo,Email,Password,Location,Language
+1,Radha Devi,32,9876500001,radha@example.org,hashed_pw_1,Nalgonda,Telugu
+2,Sunitha Rao,29,9876500002,sunitha@example.org,hashed_pw_2,Warangal,Telugu
+3,Kavita Kumari,35,9876500003,kavita@example.org,hashed_pw_3,Karimnagar,Hindi
+4,Padmavathi G,41,9876500004,padma@example.org,hashed_pw_4,Guntur,Telugu
+5,Asha Rani,27,9876500005,asha@example.org,hashed_pw_5,Nalgonda,Hindi

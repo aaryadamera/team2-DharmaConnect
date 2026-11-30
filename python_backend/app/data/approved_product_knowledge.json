@@ -1,0 +1,64 @@
+[
+  {
+    "product_id": 1,
+    "product_name": "Solar Study Lamp",
+    "category": "Solar Lighting",
+    "approved_price_inr": 450.0,
+    "approved_specs": [
+      "Rechargeable LED study lamp powered by a small solar panel",
+      "Designed for evening studying and household lighting without grid electricity"
+    ],
+    "approved_benefits": [
+      "Reduces recurring spending on kerosene or disposable batteries",
+      "Produces no indoor smoke compared to kerosene lamps"
+    ],
+    "usage_instructions": "Place the solar panel in direct sunlight during the day before evening use.",
+    "safety_notes": "Do not claim exact backup hours or medical eye-cure benefits beyond approved product specs."
+  },
+  {
+    "product_id": 2,
+    "product_name": "Portable Solar Dryer",
+    "category": "Solar Appliances",
+    "approved_price_inr": 1800.0,
+    "approved_specs": [
+      "Enclosed solar drying unit for drying grains, spices, vegetables, and fruits",
+      "Portable frame suitable for household and small-farm courtyards"
+    ],
+    "approved_benefits": [
+      "Helps protect produce from dust, insects, and sudden light rain compared to open ground drying",
+      "Uses free sunlight with no electricity or fuel cost"
+    ],
+    "usage_instructions": "Spread washed produce evenly on the drying tray in an open sunny area.",
+    "safety_notes": "Do not guarantee exact drying times or income figures."
+  },
+  {
+    "product_id": 3,
+    "product_name": "Family Hygiene Kit",
+    "category": "Health & Hygiene",
+    "approved_price_inr": 250.0,
+    "approved_specs": [
+      "Household hygiene bundle containing soap and basic personal hygiene supplies",
+      "Packaged for regular family use"
+    ],
+    "approved_benefits": [
+      "Supports daily handwashing and household cleanliness habits",
+      "Convenient single-pack purchase for families"
+    ],
+    "usage_instructions": "Store in a dry place and use soap with clean water for regular handwashing.",
+    "safety_notes": "Do NOT make medical claims (do not say it cures or prevents specific diseases)."
+  },
+  {
+    "product_id": 4,
+    "product_name": "Solar Home Lantern",
+    "category": "Solar Lighting",
+    "approved_price_inr": 950.0,
+    "approved_specs": [
+      "Portable solar lantern for general room and outdoor lighting"
+    ],
+    "approved_benefits": [
+      "Provides reliable light during power outages using solar charging"
+    ],
+    "usage_instructions": "Charge in direct sunlight during daytime hours.",
+    "safety_notes": "Currently out of stock in synthetic catalog; inform customers if unavailable before taking orders."
+  }
+]

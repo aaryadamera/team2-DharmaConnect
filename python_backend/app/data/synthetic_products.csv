@@ -1,0 +1,5 @@
+ProductId,ProductName,CategoryId,Stock,Price
+1,Solar Study Lamp,1,45,450.0
+2,Portable Solar Dryer,2,12,1800.0
+3,Family Hygiene Kit,3,60,250.0
+4,Solar Home Lantern,1,0,950.0
