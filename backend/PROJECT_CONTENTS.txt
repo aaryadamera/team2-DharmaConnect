@@ -1,0 +1,1 @@
+DharmaConnect Java Backend project\nFiles generated: 54\nPackage: com.springboot.backend\nSpring Boot: 3.5.7\nJava target: 21 (works with JDK 22)\nSee README.md for setup and integration notes.\n
